@@ -129,6 +129,10 @@ const authSlice = createSlice({
     setEmail(state, action) {
       state.email = action.payload;
     },
+    restoreSession(state, action) {
+      state.user = action.payload;
+      state.isAuthenticated = true;
+    },
   },
   extraReducers: (builder) => {
     // Login
@@ -230,5 +234,5 @@ const authSlice = createSlice({
   },
 });
 
-export const { logout, clearError, setStep, setEmail } = authSlice.actions;
+export const { logout, clearError, setStep, setEmail, restoreSession } = authSlice.actions;
 export const authReducer = authSlice.reducer;
