@@ -1,0 +1,7 @@
+export const Topbar = () => {
+  return (
+    <header className="h-14 border-b flex items-center px-6">
+      Topbar
+    </header>
+  );
+};
